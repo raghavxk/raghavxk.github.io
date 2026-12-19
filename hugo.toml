@@ -1,0 +1,120 @@
+baseURL = "https://raghavxk.github.io/"
+locale = "en-us"
+title = "Raghavendra | Software Engineer"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  env = "production"
+  title = "Raghavendra"
+  description = "Software Engineer working on petabyte-scale distributed systems for observability, telemetry ingestion, and indexing."
+  author = "Raghavendra"
+  defaultTheme = "auto"
+
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = false
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  ShowToc = true
+  TocOpen = false
+  disableSpecial1stPost = false
+  hideFooter = false
+
+  [params.profileMode]
+    enabled = true
+    title = "Hi, I'm Raghav"
+    subtitle = "Software Engineer building large-scale distributed systems for observability—ingesting petabytes of logs & metrics daily and powering APIs serving 200M+ data objects/min. I write about distributed systems, performance, and reliability, and take on select consulting work."
+    imageUrl = "" # Add a path like "/images/avatar.jpg" (placed in static/images/avatar.jpg)
+    imageWidth = 140
+    imageHeight = 140
+    imageTitle = "Raghav"
+
+    [[params.profileMode.buttons]]
+      name = "Blog"
+      url = "/posts/"
+
+    [[params.profileMode.buttons]]
+      name = "Projects"
+      url = "/projects/"
+
+    [[params.profileMode.buttons]]
+      name = "Resume"
+      url = "/resume/"
+
+    [[params.profileMode.buttons]]
+      name = "Hire Me"
+      url = "/hire-me/"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/raghavxk"
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/raghavxk/"
+
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:you@example.com"
+
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Blog"
+    url = "/posts/"
+    weight = 10
+
+  [[menu.main]]
+    identifier = "projects"
+    name = "Projects"
+    url = "/projects/"
+    weight = 20
+
+  [[menu.main]]
+    identifier = "resume"
+    name = "Resume"
+    url = "/resume/"
+    weight = 30
+
+  [[menu.main]]
+    identifier = "hire-me"
+    name = "Hire Me"
+    url = "/hire-me/"
+    weight = 40
+
+  [[menu.main]]
+    identifier = "archives"
+    name = "Archives"
+    url = "/archives/"
+    weight = 50
+
+  [[menu.main]]
+    identifier = "search"
+    name = "Search"
+    url = "/search/"
+    weight = 60
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
