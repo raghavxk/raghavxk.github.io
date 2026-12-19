@@ -1,10 +1,9 @@
 ---
-title: "Hello World: Setting Up My Engineering Blog with Hugo & PaperMod"
+title: "Hello World: Setting Up My Engineering Blog with Hugo & Bear Blog"
 date: 2026-12-19T12:00:00+05:30
 draft: false
 tags: ["hugo", "markdown", "engineering"]
-summary: "Why I chose Hugo and PaperMod for a fast, Markdown-first personal website and technical blog."
-ShowToc: true
+summary: "Why I chose Hugo and Bear Blog for a fast, Markdown-first personal website and technical blog."
 ---
 
 Welcome to my personal site. I wanted a fast, zero-bloat setup where I can write everything in **Markdown**—blog posts, project case studies, and my resume—and deploy automatically via GitHub Pages.

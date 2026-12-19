@@ -16,7 +16,7 @@ A selection of production systems, open-source tools, and side projects. Each en
 - **Problem:** Describe the bottleneck or user pain point you solved.
 - **Approach:** Explain the key technical decisions, trade-offs, and architecture.
 - **Outcome:** Measurable result (e.g., *2x throughput, 40% lower latency, 500+ GitHub stars*).
-- **Links:** [GitHub](https://github.com/raghavxk) · [Write-up](/posts/)
+- **Links:** [GitHub](https://github.com/raghavxk) · [Write-up](/blog/)
 
 ---
 
