@@ -23,7 +23,7 @@ Software Engineer specializing in large-scale distributed systems for observabil
 - *Details coming soon.*
 
 ### Backend Engineer — Praetorian
-*Dec 2023 – May 2024*
+*Nov 2023 – May 2024*
 
 - **Cloud Integrations:** Designed and developed a cloud scanner for Azure and AWS capable of scanning 10k assets per minute.
 - **Threat Feed:** Developed a service enabling the identification and tracking of zero-day exploits and vulnerabilities, consistently serving 100 TPS.
