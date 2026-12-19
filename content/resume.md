@@ -17,7 +17,7 @@ Software Engineer specializing in large-scale distributed systems for observabil
 
 ## Experience
 
-### Software Engineer — Sumo Logic
+### Senior Software Engineer — Sumo Logic
 *June 2024 – Present*
 
 - *Details coming soon.*
