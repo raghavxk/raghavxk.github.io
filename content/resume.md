@@ -17,18 +17,34 @@ Software Engineer specializing in large-scale distributed systems for observabil
 
 ## Experience
 
-### Senior Software Engineer — Company Name
-*Month YYYY – Present · Location / Remote*
+### Software Engineer — Sumo Logic
+*June 2024 – Present*
 
-- Architected and shipped **[key system/feature]**, reducing p99 latency by **X%** and cutting infrastructure costs by **$Y/month**.
-- Led migration from **[legacy stack]** to **[modern stack]** with zero downtime across **N** production services.
-- Mentored engineers through design reviews, RFCs, and on-call runbooks.
+- *Details coming soon.*
 
-### Software Engineer — Previous Company
-*Month YYYY – Month YYYY · Location*
+### Backend Engineer — Praetorian
+*Dec 2023 – May 2024*
 
-- Built **[API / pipeline / product]** serving **X+ requests/sec** using **[Go / Python / TypeScript / PostgreSQL]**.
-- Automated CI/CD and observability (OpenTelemetry, Prometheus, Grafana), cutting deployment lead time from hours to minutes.
+- **Cloud Integrations:** Designed and developed a cloud scanner for Azure and AWS capable of scanning 10k assets per minute.
+- **Threat Feed:** Developed a service enabling the identification and tracking of zero-day exploits and vulnerabilities, consistently serving 100 TPS.
+- **Integrations Service:** Improved performance of the integrations service by bringing API latency down from 3.5s to 300ms (p95).
+- **Jira Integration:** Added capabilities to push vulnerabilities from our system to customer Jira instances and maintain a 2-way sync.
+- **Vulnerability Service Redesign:** Redesigned and rearchitected a legacy service, boosting availability from 99% to 99.9% while improving p95 latency from 2s to 200ms.
+
+### Backend Engineer Intern — SuperShare
+*Aug 2022 – July 2023*
+
+- **Livestreams:** Developed a platform for influencers to identify and understand their fanbase by analyzing comments data from their YouTube streams.
+- **Analytics Crunching:** Built a Kafka-based ingestion pipeline for clickstream data enabling near real-time crunching and analytics, reducing delay from 30 minutes to near real-time.
+- **Webhook Service:** Implemented a task queue-based solution for the webhook service, increasing overall platform availability and reducing database spending by 30%.
+- **IaC:** Assisted in establishing a fully automated and scalable infrastructure on AWS using Terraform (ECS, EC2, Cloudflare, etc.).
+- **CI/CD:** Implemented CI/CD pipelines using GitHub Actions, streamlining deployments and reducing deployment time from 8 minutes to 90 seconds.
+- **Migration to Microservices:** Participated in an org-wide initiative to break down and rewrite a Kotlin/Spring Boot application into Go microservices.
+
+### Backend Engineer Intern — Datasigns Fintech
+*Apr 2022 – July 2022*
+
+- **Transition to Microservices:** Migrated a Java monolith to Python microservices; developed a generic outbound communications service using a Pub/Sub model to handle WhatsApp messages, SMS, emails, and more.
 
 ---
 
