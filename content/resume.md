@@ -20,7 +20,7 @@ Software Engineer specializing in large-scale distributed systems for observabil
 ### Senior Software Engineer — Sumo Logic
 *June 2024 – Present*
 
-- *Details coming soon.*
+- Build and maintain high-throughput ingestion systems for logs, metrics, and traces processing petabytes of data daily.
 
 ### Backend Engineer — Praetorian
 *Nov 2023 – May 2024*
