@@ -13,6 +13,6 @@ I enjoy solving engineering challenges involved in operating distributed systems
 ---
 
 - Read my [Blog](/blog/) on distributed systems, observability, and backend engineering
-- Check out my [Projects](/projects/) and [Resume](/resume/)
+- Check out my [Resume](/resume/) and [Good Reads](/reads/)
 - Looking to work together? See [Hire Me](/hire-me/)
 - Find me on [GitHub](https://github.com/raghavxk) and [LinkedIn](https://www.linkedin.com/in/raghavxk/)
